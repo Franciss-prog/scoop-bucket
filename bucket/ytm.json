@@ -1,16 +1,16 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "YouTube Music player for the terminal",
     "homepage": "https://github.com/Franciss-Prog/go-ytm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Franciss-Prog/go-ytm/releases/download/v0.1.0/ytm_0.1.0_windows_amd64.zip",
-            "hash": "3619819b45378b0429d0937475454269694a597a5c38bc5d70e53d4a2e178753"
+            "url": "https://github.com/Franciss-Prog/go-ytm/releases/download/v0.2.0/ytm_0.2.0_windows_amd64.zip",
+            "hash": "60d42c0af4b7a0aeeb52bd202c32074bdb4c4ddd04b16bd36b37a65bbf0db7dd"
         },
         "arm64": {
-            "url": "https://github.com/Franciss-Prog/go-ytm/releases/download/v0.1.0/ytm_0.1.0_windows_arm64.zip",
-            "hash": "208352e9ee6df20048b816a804611251d627db30477e24781fd0844adcd9bfc5"
+            "url": "https://github.com/Franciss-Prog/go-ytm/releases/download/v0.2.0/ytm_0.2.0_windows_arm64.zip",
+            "hash": "4d1c6074c11713a8eeb571d28882a0a5a1a7944ab23f0149176ee01580a2f31d"
         }
     },
     "bin": "ytm.exe",
